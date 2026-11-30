@@ -60,9 +60,9 @@
     "workflow:check": "node scripts/check-workflow-security.mjs"
   },
   "dependencies": {
-    "@modelcontextprotocol/server": "^2.0.0",
-    "sharp": "^0.35.4",
-    "zod": "^4.4.3"
+    "@modelcontextprotocol/server": "^2.4.0",
+    "sharp": "^0.35.5",
+    "zod": "^4.6.7"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
